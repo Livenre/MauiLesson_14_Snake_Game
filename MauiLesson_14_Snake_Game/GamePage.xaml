@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiLesson_14_Snake_Game.GamePage"
+             BackgroundColor="#121212"
+             Shell.NavBarIsVisible="False">
+
+    <VerticalStackLayout VerticalOptions="Center"
+                         HorizontalOptions="Center"
+                         Spacing="12"
+                         Padding="20">
+
+        <HorizontalStackLayout Spacing="10"
+                               HorizontalOptions="Center">
+            <Border Stroke="#333333"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 6"
+                    BackgroundColor="#1A1A1A"
+                    Padding="16,6">
+                <Label x:Name="TimerLabel"
+                       Text="00:00"
+                       TextColor="#FFFFFF"
+                       FontSize="20"
+                       FontAttributes="Bold"
+                       VerticalTextAlignment="Center"
+                       HorizontalTextAlignment="Center" />
+            </Border>
+
+            <Border Stroke="#333333"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 6"
+                    BackgroundColor="#1A1A1A"
+                    Padding="16,6">
+                <Label x:Name="ScoreLabel"
+                       Text="Счёт: 0"
+                       TextColor="#FFD54F"
+                       FontSize="20"
+                       FontAttributes="Bold"
+                       VerticalTextAlignment="Center"
+                       HorizontalTextAlignment="Center" />
+            </Border>
+
+            <Button x:Name="PauseButton"
+                    Text="||"
+                    WidthRequest="46"
+                    HeightRequest="42"
+                    Padding="0"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    BackgroundColor="#2A2A2A"
+                    TextColor="#FFFFFF"
+                    CornerRadius="6"
+                    Clicked="OnPauseClicked" />
+        </HorizontalStackLayout>
+
+        <Label x:Name="StatusLabel"
+               Text="Выберите направление, чтобы начать"
+               TextColor="#E0E0E0"
+               FontSize="16"
+               FontAttributes="Bold"
+               HeightRequest="24"
+               HorizontalOptions="Center"
+               VerticalTextAlignment="Center" />
+
+        <Border Stroke="#333333"
+                StrokeThickness="2"
+                StrokeShape="RoundRectangle 6"
+                BackgroundColor="#242424"
+                HorizontalOptions="Center">
+            <Grid x:Name="GameGrid"
+                  WidthRequest="340"
+                  HeightRequest="340"
+                  RowSpacing="2"
+                  ColumnSpacing="2"
+                  Padding="2"
+                  BackgroundColor="#242424" />
+        </Border>
+
+        <Grid RowDefinitions="52,52"
+              ColumnDefinitions="72,72,72"
+              RowSpacing="8"
+              ColumnSpacing="8"
+              HorizontalOptions="Center">
+
+            <Button x:Name="UpButton"
+                    Grid.Row="0" Grid.Column="1"
+                    Text="▲"
+                    FontSize="18"
+                    BackgroundColor="#2A2A2A"
+                    TextColor="#FFFFFF"
+                    Clicked="OnUpClicked" />
+
+            <Button x:Name="LeftButton"
+                    Grid.Row="1" Grid.Column="0"
+                    Text="◀"
+                    FontSize="18"
+                    BackgroundColor="#2A2A2A"
+                    TextColor="#FFFFFF"
+                    Clicked="OnLeftClicked" />
+
+            <Button x:Name="DownButton"
+                    Grid.Row="1" Grid.Column="1"
+                    Text="▼"
+                    FontSize="18"
+                    BackgroundColor="#2A2A2A"
+                    TextColor="#FFFFFF"
+                    Clicked="OnDownClicked" />
+
+            <Button x:Name="RightButton"
+                    Grid.Row="1" Grid.Column="2"
+                    Text="▶"
+                    FontSize="18"
+                    BackgroundColor="#2A2A2A"
+                    TextColor="#FFFFFF"
+                    Clicked="OnRightClicked" />
+        </Grid>
+
+        <HorizontalStackLayout Spacing="10"
+                               HorizontalOptions="Center">
+            <Button x:Name="RestartButton"
+                    Text="Рестарт"
+                    WidthRequest="120"
+                    HeightRequest="44"
+                    FontSize="15"
+                    FontAttributes="Bold"
+                    BackgroundColor="#4CAF50"
+                    TextColor="#FFFFFF"
+                    Clicked="OnRestartClicked" />
+
+            <Button Text="Цвета"
+                    WidthRequest="100"
+                    HeightRequest="44"
+                    FontSize="15"
+                    BackgroundColor="#2A2A2A"
+                    TextColor="#E0E0E0"
+                    Clicked="OnCustomizeClicked" />
+
+            <Button Text="Меню"
+                    WidthRequest="100"
+                    HeightRequest="44"
+                    FontSize="15"
+                    BackgroundColor="#2A2A2A"
+                    TextColor="#CCCCCC"
+                    Clicked="OnMenuClicked" />
+        </HorizontalStackLayout>
+
+    </VerticalStackLayout>
+</ContentPage>

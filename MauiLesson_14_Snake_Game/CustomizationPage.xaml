@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiLesson_14_Snake_Game.CustomizationPage"
+             BackgroundColor="#121212"
+             Shell.NavBarIsVisible="False">
+
+    <VerticalStackLayout VerticalOptions="Center"
+                         HorizontalOptions="Center"
+                         Spacing="22"
+                         Padding="24">
+
+        <Label Text="Кастомизация"
+               TextColor="#FFFFFF"
+               FontSize="26"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+
+        <Border Stroke="#333333"
+                StrokeThickness="2"
+                StrokeShape="RoundRectangle 6"
+                BackgroundColor="#242424"
+                HorizontalOptions="Center">
+            <Grid x:Name="PreviewGrid"
+                  WidthRequest="240"
+                  HeightRequest="42"
+                  ColumnDefinitions="*,*,*,*,*,*"
+                  ColumnSpacing="2"
+                  Padding="2"
+                  BackgroundColor="#242424" />
+        </Border>
+
+        <VerticalStackLayout Spacing="10"
+                             HorizontalOptions="Center">
+            <Label x:Name="SnakeColorTitle"
+                   Text="Цвет змейки"
+                   TextColor="#CCCCCC"
+                   FontSize="15"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Grid x:Name="SnakeColorsGrid"
+                  RowDefinitions="48,48"
+                  ColumnDefinitions="74,74,74"
+                  RowSpacing="10"
+                  ColumnSpacing="10"
+                  HorizontalOptions="Center" />
+        </VerticalStackLayout>
+
+        <VerticalStackLayout Spacing="10"
+                             HorizontalOptions="Center">
+            <Label x:Name="FoodColorTitle"
+                   Text="Цвет еды"
+                   TextColor="#CCCCCC"
+                   FontSize="15"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Grid x:Name="FoodColorsGrid"
+                  RowDefinitions="48,48"
+                  ColumnDefinitions="74,74,74"
+                  RowSpacing="10"
+                  ColumnSpacing="10"
+                  HorizontalOptions="Center" />
+        </VerticalStackLayout>
+
+        <Button Text="Готово"
+                WidthRequest="242"
+                HeightRequest="48"
+                FontSize="16"
+                FontAttributes="Bold"
+                BackgroundColor="#4CAF50"
+                TextColor="#FFFFFF"
+                CornerRadius="8"
+                HorizontalOptions="Center"
+                Clicked="OnDoneClicked" />
+
+    </VerticalStackLayout>
+</ContentPage>

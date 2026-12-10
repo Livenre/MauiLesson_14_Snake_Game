@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiLesson_14_Snake_Game.MainPage"
+             BackgroundColor="#121212"
+             Shell.NavBarIsVisible="False">
+
+    <VerticalStackLayout VerticalOptions="Center"
+                         HorizontalOptions="Center"
+                         Spacing="16"
+                         Padding="24">
+
+        <Label Text="Змейка"
+               TextColor="#FFFFFF"
+               FontSize="36"
+               FontAttributes="Bold"
+               Margin="0,0,0,8"
+               HorizontalOptions="Center" />
+
+        <Button Text="Старт"
+                WidthRequest="220"
+                HeightRequest="52"
+                FontSize="18"
+                FontAttributes="Bold"
+                BackgroundColor="#4CAF50"
+                TextColor="#FFFFFF"
+                CornerRadius="8"
+                HorizontalOptions="Center"
+                Clicked="OnStartClicked" />
+
+        <Button Text="Кастомизация"
+                WidthRequest="220"
+                HeightRequest="46"
+                FontSize="16"
+                BackgroundColor="#2A2A2A"
+                TextColor="#E0E0E0"
+                CornerRadius="8"
+                HorizontalOptions="Center"
+                Clicked="OnCustomizeClicked" />
+
+        <VerticalStackLayout x:Name="SettingsContainer"
+                             Spacing="10"
+                             HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+</ContentPage>
